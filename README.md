@@ -1,4 +1,4 @@
-### Hi there 👋, Hi I'm Michał
+### Hi there 👋, Hi I'm Tine Vitr
 ## 🙍 About me
 
 Hello, I'm Tine. I'm front-end developer from Indonesia. I enjoy building sites and apps. My focus is React (Next.js and Vite).
