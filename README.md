@@ -5,7 +5,7 @@ Hello, I'm Tine. I'm front-end developer from Indonesia. I enjoy building sites 
 
 Contact ↓
 
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:skolakmichal1@gmail.com)](mailto:contact@nict.my.id)
+[![Email](https://img.shields.io/badge/Email-444444?style=flat-square&logo=mail.ru&logoColor=white)](mailto:contact@nict.my.id)
 [![X (Twitter)](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/TineFathur)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Nine12fq)
 
